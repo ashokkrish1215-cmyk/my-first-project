@@ -1,24 +1,4 @@
--- NEURAL AI GUI
--- Single-file Roblox Lua script
-
-local Players = game:GetService("Players")
-local UIS = game:GetService("UserInputService")
-local TweenService = game:GetService("TweenService")
-
-local player = Players.LocalPlayer
-local character = player.Character or player.CharacterAdded:Wait()
-
-local flying = false
-local flySpeed = 50
-local jumpHeight = 50
-local walkSpeed = 16
-
-local gui = Instance.new("ScreenGui")
-gui.Name = "NeuralAI"
-gui.ResetOnSpawn = false
-gui.Parent = player:WaitForChild("PlayerGui")
-
--- MAIN WINDOW
+-- NEpAIN WINDOW
 local main = Instance.new("Frame")
 main.Size = UDim2.new(0, 340, 0, 390)
 main.Position = UDim2.new(0.5, -170, 0.5, -195)
